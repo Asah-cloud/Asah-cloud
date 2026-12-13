@@ -27,7 +27,7 @@ Multi-company event attendance platform built with **Laravel 13, Livewire 4, Pos
 - Covered by automated Pest tests
 
 ### Other work
-- **Church Management System** — Laravel 13, Filament 5, Livewire, role-based access
+- **[Church Management System](https://github.com/Asah-cloud/church-management-system)** — parish admin back office + member portal (Laravel 13, Filament 5, Livewire 4, SMS notifications, 59 Pest tests)
 - **Asah Apex Market** — location-aware marketplace for local services in Ghana (Filament, Livewire)
 - **REST APIs + React** — Sanctum-secured APIs consumed by a React single-page app
 - **[Spatie Roles & Permissions setup](https://github.com/Asah-cloud/Spatie-Admin-Roles-Setup-)** — admin panel exploring role-based access in Laravel
